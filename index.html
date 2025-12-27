@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Flappy Bird - Erdem Baba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="ui-layer">
+        <!-- Skor Tablosu -->
+        <div id="score" class="score-display">0</div>
+        
+        <!-- Başlangıç Ekranı -->
+        <div id="start-screen">
+            <h1>FLAPPY BIRD</h1>
+            <p>Erdem Baba Özel Sürüm</p>
+            <button class="btn" onclick="startGame()">BAŞLA</button>
+            <p class="controls-hint">Zıplamak için Boşluk veya Tıkla!</p>
+        </div>
+
+        <!-- Oyun Bitti Ekranı -->
+        <div id="game-over-screen" class="hidden">
+            <h1>OYUN BİTTİ</h1>
+            <p id="final-score-text">Skorun: 0</p>
+            <button class="btn" onclick="startGame()">TEKRAR DENE</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
